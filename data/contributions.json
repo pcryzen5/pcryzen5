@@ -1,22 +1,22 @@
 {
   "username": "pcryzen5",
-  "generated_at": "2026-11-29T15:41:11Z",
+  "generated_at": "2026-11-30T19:28:33Z",
   "range": {
     "start": "2025-11-30",
+    "end": "2026-11-30"
+  },
+  "total_contributions": 388,
+  "active_days": 132,
+  "avg_per_active_day": 2.9,
+  "current_streak": {
+    "length": 131,
+    "start": "2026-07-22",
     "end": "2026-11-29"
   },
-  "total_contributions": 387,
-  "active_days": 131,
-  "avg_per_active_day": 3.0,
-  "current_streak": {
-    "length": 130,
-    "start": "2026-07-22",
-    "end": "2026-11-28"
-  },
   "longest_streak": {
-    "length": 130,
+    "length": 131,
     "start": "2026-07-22",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-10-02",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 115
+      "total": 116
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
